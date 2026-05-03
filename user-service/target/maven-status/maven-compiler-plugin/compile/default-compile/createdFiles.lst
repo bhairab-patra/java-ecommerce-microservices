@@ -1,0 +1,3 @@
+com\ecommerce\user\entity\User$Role.class
+com\ecommerce\user\entity\User.class
+com\ecommerce\user\repository\UserRepository.class
